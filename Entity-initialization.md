@@ -22,7 +22,8 @@ Why not chain?
 
 Another way of entity initialization:
 
-```void MyScene::createBasket(string color, vec2 pos) {
+```
+void MyScene::createBasket(string color, vec2 pos) {
     auto basket = EM->create([](EP e) {
 
         auto sprite = e->add<Sprite>();
@@ -33,4 +34,5 @@ Another way of entity initialization:
 
         e->add<BasketCtrl>()->setColor(color);
     });
-}```
+}
+```
