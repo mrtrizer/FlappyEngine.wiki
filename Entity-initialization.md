@@ -1,4 +1,4 @@
-Example:
+Simplest intuitive entity initialization:
 
 ```
 void MyScene::createBasket(string color, vec2 pos) {
@@ -13,12 +13,6 @@ void MyScene::createBasket(string color, vec2 pos) {
     basket->add<BasketCtrl>()->setColor(color);
 }
 ```
-Why not chain?
-
-
-1. You need return **this** from every setter
-2. You will return different pointers from current and parent class, so, you need call setters in right order. Thus, more dumb mistakes.
-3. Standard doesn't determine order of argument calculation. So, more mistakes and unpredictable behaviour.
 
 Another way of entity initialization:
 
@@ -36,3 +30,10 @@ void MyScene::createBasket(string color, vec2 pos) {
     });
 }
 ```
+
+About components. Why not chain?
+
+
+1. You need return **this** from every setter
+2. You will return different pointers from current and parent class, so, you need call setters in right order. Thus, more dumb mistakes.
+3. Standard doesn't determine order of argument calculation. So, more mistakes and unpredictable behaviour.
