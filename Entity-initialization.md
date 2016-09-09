@@ -14,11 +14,11 @@ void MyScene::createBasket(string color, vec2 pos) {
 }
 ```
 
-Another way of entity initialization:
+Another way of entity initialization. Using of lambda to simulate "Pascal with":
 
 ```
 void MyScene::createBasket(string color, vec2 pos) {
-    auto basket = EM->create([](EP e) {
+    EM->create([](EP e) {
 
         auto sprite = e->add<Sprite>();
         sprite->setPath(string("atlas_baskets:") + color);
