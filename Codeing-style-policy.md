@@ -1,22 +1,27 @@
-Class names are composed in order or inheritance. 
-First word is a base class. 
-Interface names are started by 'I' prefix. 
+Class names are composed in order of inheritance. 
+Base class is the last word of full class name.
+Interface names are started with 'I' prefix. 
 Interfaces are not presented in names.
 
 * Res
-* ResTexture - Res <- ResTexture
-* ResTextureGL - Res <- ResTexture <- ResTextureGL
-* ResAtlas - Res <- ResAtlas
-* ResScene - Res <- ResScene
+* TextureRes - Res <- TextureRes
+* GLTextureRes - Res <- TextureRes <- GLTextureRes
+* AtlasRes - Res <- AtlasRes
+* SceneRes - Res <- SceneRes
 
 * ResFactory
-* ResFactoryTexture
-* ResFactoryTextureGL
-* ResFactoryTextureGLQt
-* ResFactoryAtlas
-* ResFactoryAtlasJson
-* ResFactoryAtlasJsonQt
+* TextureResFactory ResFactory <- TextureResFactory
+* GLTextureResFactory ResFactory <- TextureResFactory <- GLTextureResFactory
+* QtGLTextureResFactory ResFactory <- TextureResFactory <- GLTextureResFactory <- QtGLTextureResFactory
+* AtlasResFactory ResFactory <- AtlasResFactory
+* JsonAtlasResFactory
+* QtJsonAtlasResFactory 
 
 * Scene
-* SceneDefault
-* SceneGenerated
+* DefaultScene
+* GeneratedScene
+
+* ResManager
+* SceneManager
+
+* ManagerList
