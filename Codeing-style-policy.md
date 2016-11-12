@@ -25,3 +25,9 @@ Interfaces are not presented in names.
 * SceneManager
 
 * ManagerList
+
+
+Names of fields of complex types consists of name itself and type.
+* dependencyList
+* resMap
+* currentScene
