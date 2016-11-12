@@ -27,7 +27,10 @@ Interfaces are not presented in names.
 * ManagerList
 
 
-Names of fields of complex types consists of name itself and type.
-* dependencyList
-* resMap
-* currentScene
+Names of fields of complex types consists of "m_" prefix, name itself and type.
+* m_dependencyList
+* m_resMap
+* m_currentScene
+
+File name of class files called at same case as class itself.
+ResManager -> ResManager.cpp, ResManager.h
