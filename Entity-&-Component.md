@@ -1,3 +1,6 @@
+## Manager lists
+ManagerList class is alwais the top of object 
+
 ## Entities
 Entity is just a simple container for components. Entity doesn't contain buisness logic.
 Every entity has an instance of EventBus used to handle incoming events from top level elements. Every connected component uses entity EventBus to emit local events to neighbour components and handle top level events.
