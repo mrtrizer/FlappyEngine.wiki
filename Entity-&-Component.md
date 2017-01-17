@@ -1,5 +1,6 @@
 ## Entities
-Entity is just a simple container for components. Entity doesn't contain buisness logic. 
+Entity is just a simple container for components. Entity doesn't contain buisness logic.
+Every entity has an instance of EventBus used to handle incoming events from top level elements. Every connected component uses entity EventBus to emit local events to neighbour components and handle top level events.
 ### How to initialize
 To create entity in the root:
 ```
@@ -33,7 +34,7 @@ for (auto& component = entity->components<TestComponent>())
     ...
 ```
 
-# Component live time
+# Component live cycle
 ## Constructor
 Initialization of component member fields. Do not try access to entity here. In this stage component is not added to entity yet. Use constructor only for internal initialization essential way.
 ## Added to entity
