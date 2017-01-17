@@ -1,5 +1,12 @@
 ## Manager lists
-ManagerList class is alwais the top of object 
+ManagerList class is always the top of object hierarchy. It could be several hierarchy in project, even nested in each other. ManagerList constains Managers and provides functions to search and manage them.
+
+## Managers
+Managers are kind of subsystems in object hierarchy. All rest objects in hierarchy have access to managers.
+Examples of managers:
+- EntityManager - contains list of entities and provides access from entities to other managers.
+- RenderManager - renders entities from EntityManager
+- InputManager - provides user input to other objects in hierarchy
 
 ## Entities
 Entity is just a simple container for components. Entity doesn't contain buisness logic.
