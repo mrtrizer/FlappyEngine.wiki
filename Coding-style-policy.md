@@ -34,3 +34,9 @@ Names of fields of complex types consists of "m_" prefix, name itself and type.
 
 File name of class files called at same case as class itself.
 ResManager -> ResManager.cpp, ResManager.h
+
+
+# Prefixes
+Use A prefix for abstract classes
+You can use I prefix for interfaces
+Use m_ prefix for member fields
