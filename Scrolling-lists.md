@@ -12,3 +12,5 @@ Draws:
 ```
 - Create many anonymous scenes in the scene list. Maybe it's possible to create isolated scene list?
 ```
+
+Other option is using of scissor. The problem is representing of scissor in component.
