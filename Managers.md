@@ -1,6 +1,5 @@
 I'm just writing down the ideas I came to tomorrow morning.
 I found an analogy for the idea of Entity-Component-Manager(don't confuse with System) architecture.
-Let's suppose, all population of the object hierarchy are Entities and Components. Entities are objects itself, and components just assigned to them. Managers inherit Components and represent extended functionality.
 
 The general idea is: 
 
