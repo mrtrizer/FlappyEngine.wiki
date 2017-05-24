@@ -5,3 +5,4 @@ Main reason of distinguishing of Managers and ManagerLists and separation of ind
 
 In half a year :))) 
 Finally I've decided to rid off ManagerLists. Now all managers are referenced from components and added there by appropriate events. And I no need to hold all the references in one place.
+Read this for understanding: [https://github.com/mrtrizer/FlappyEngine/wiki/Managers](https://github.com/mrtrizer/FlappyEngine/wiki/Managers)
