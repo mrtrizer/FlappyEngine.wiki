@@ -1,0 +1,2 @@
+![](https://lh3.googleusercontent.com/n6uiSZYp8Xrt7YMvOKRKtgr0L-pnxbANUut-P4MGNFvqPUUur_6GWaLLAcyCnJKUUpfUyLXpcR_IjEtgi_iD=w1903-h1131)
+Holder's methods `moveToHeap()` and `moveTo(chank)` allow to move instance of an object to an optimal location.
