@@ -1,5 +1,0 @@
-# Hard to imagine and explore hierarchy of objects during runtime
-I can suppose, it's possible to invent some code policy in order to help overcome this problem. But, as for me, the best solution is to eliminate all reasons to think about hierarchy. Every module, window, other piece of code should be self-sufficient and independant of parents in ideal case. But, ofc, this is impossible.
-
-Talking about entity-component game engine. We have components which obviously should perform number of interactions up and down in hierarchy. But, you can't be sure that parent entity has required component, you can't be even sure that the parent element is. Thus you should check existence of these objects before accessing to them.
-So, the idea is do mark dependencies of every component explicitly and forbid performing of inter-component communication without satisfying dependencies.
