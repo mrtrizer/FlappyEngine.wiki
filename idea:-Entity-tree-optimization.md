@@ -1,1 +1,0 @@
-![](https://lh5.googleusercontent.com/mgLzM7EpZ_5aqi_E8spgD6cxUFvOWi6rbf0Ce1ZBpvTXg59h9ahgfZ9RVO-AF4chXlsw5ugPrFSETbdXpPsO=w1903-h1131)
